@@ -2,7 +2,7 @@
   "0xadada": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.741Z",
+    "lastPolledAt": "2027-01-01T19:44:41.215Z",
     "etag": "W/\"6797f7d2-bea78\"",
     "lastModified": "Mon, 27 Jan 2025 21:17:06 GMT",
     "lastSuccessAt": "2026-06-11T02:55:06.853Z",
@@ -13,10 +13,10 @@
   "8th-light": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.777Z",
+    "lastPolledAt": "2027-01-01T19:44:41.250Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:10.777Z",
+    "lastSuccessAt": "2027-01-01T19:44:41.250Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:06.914Z",
     "backfillDepth": 25
@@ -24,7 +24,7 @@
   "advanced-web-machinery": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.779Z",
+    "lastPolledAt": "2027-01-01T19:44:41.252Z",
     "etag": "W/\"6aea4bc6-43085\"",
     "lastModified": "Tue, 03 Nov 2026 21:01:58 GMT",
     "lastSuccessAt": "2026-12-31T23:26:57.364Z",
@@ -35,10 +35,10 @@
   "airbnb": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.780Z",
+    "lastPolledAt": "2027-01-01T19:44:41.254Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:10.780Z",
+    "lastSuccessAt": "2027-01-01T19:44:41.254Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:06.916Z",
     "backfillDepth": 10
@@ -46,7 +46,7 @@
   "alex-russell": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.781Z",
+    "lastPolledAt": "2027-01-01T19:44:41.255Z",
     "etag": "W/\"b121ea3c17676523684d58e955ea2345-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-26T21:41:06.974Z",
@@ -57,10 +57,10 @@
   "amit-merchant": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.782Z",
-    "etag": "W/\"0847b87df7c964d8247303a3e6440663\"",
+    "lastPolledAt": "2027-01-01T19:44:41.257Z",
+    "etag": "W/\"1f001e11703fffad9f3b7af6c72a8bf6\"",
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:10.782Z",
+    "lastSuccessAt": "2027-01-01T19:44:41.257Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:06.918Z",
     "backfillDepth": 10
@@ -68,10 +68,10 @@
   "android": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.783Z",
+    "lastPolledAt": "2027-01-01T19:44:41.258Z",
     "etag": null,
     "lastModified": "Tue, 29 Dec 2026 17:13:07 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:10.783Z",
+    "lastSuccessAt": "2027-01-01T19:44:41.258Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:06.918Z",
     "backfillDepth": 25
@@ -79,7 +79,7 @@
   "ariya-hidayat": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.784Z",
+    "lastPolledAt": "2027-01-01T19:44:41.259Z",
     "etag": "\"6ac99433-3087\"",
     "lastModified": "Sat, 10 Oct 2026 01:26:11 GMT",
     "lastSuccessAt": "2026-10-10T05:40:44.431Z",
@@ -90,7 +90,7 @@
   "atomic-object": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.786Z",
+    "lastPolledAt": "2027-01-01T19:44:41.261Z",
     "etag": "\"b4b6195bf5fdcc5ee3c7ca3bc4961c9e\"",
     "lastModified": "Thu, 31 Dec 2026 13:00:21 GMT",
     "lastSuccessAt": "2026-12-31T14:19:37.567Z",
@@ -101,10 +101,10 @@
   "auth0": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.787Z",
+    "lastPolledAt": "2027-01-01T19:44:41.261Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:10.787Z",
+    "lastSuccessAt": "2027-01-01T19:44:41.261Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:06.921Z",
     "backfillDepth": 10
@@ -112,7 +112,7 @@
   "aws": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.249Z",
+    "lastPolledAt": "2027-01-01T19:44:41.520Z",
     "etag": null,
     "lastModified": "Tue, 15 Dec 2026 19:04:09 GMT",
     "lastSuccessAt": "2026-12-16T05:52:13.648Z",
@@ -134,7 +134,7 @@
   "bazaarvoice": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.342Z",
+    "lastPolledAt": "2027-01-01T19:44:41.642Z",
     "etag": "W/\"b731bbdb63d8ed91167629e9aad987f3\"",
     "lastModified": "Tue, 29 Sep 2026 10:23:00 GMT",
     "lastSuccessAt": "2026-09-29T12:41:41.677Z",
@@ -145,10 +145,10 @@
   "blender": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.591Z",
-    "etag": "\"3358741ada860d0dcd18c84d19528625\"",
-    "lastModified": "Fri, 01 Jan 2027 06:36:13 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:11.591Z",
+    "lastPolledAt": "2027-01-01T19:44:41.788Z",
+    "etag": "\"c9d667e0e08365367ce85a074ef510f9\"",
+    "lastModified": "Fri, 01 Jan 2027 19:44:44 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:41.788Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:08.851Z",
     "backfillDepth": 110
@@ -156,10 +156,10 @@
   "bohops": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.616Z",
+    "lastPolledAt": "2027-01-01T19:44:41.973Z",
     "etag": null,
-    "lastModified": "Mon, 10 Aug 2026 09:38:42 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:11.616Z",
+    "lastModified": "Mon, 10 Aug 2026 09:38:36 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:41.973Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:08.877Z",
     "backfillDepth": 30
@@ -167,7 +167,7 @@
   "bootstrap-com": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.721Z",
+    "lastPolledAt": "2027-01-01T19:44:42.214Z",
     "etag": "W/\"6b2cd835-b9c\"",
     "lastModified": "Thu, 24 Dec 2026 08:30:45 GMT",
     "lastSuccessAt": "2026-12-31T14:19:38.366Z",
@@ -178,7 +178,7 @@
   "canva": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.823Z",
+    "lastPolledAt": "2027-01-01T19:44:42.249Z",
     "etag": "W/\"7b38824b5f42b80419f6eba9e5c1fb6b\"",
     "lastModified": "Wed, 30 Dec 2026 23:49:03 GMT",
     "lastSuccessAt": "2026-12-31T06:01:40.253Z",
@@ -189,7 +189,7 @@
   "carlos-becker": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.833Z",
+    "lastPolledAt": "2027-01-01T19:44:42.253Z",
     "etag": "W/\"320f3177515ed0bedfe05a29fc40287d\"",
     "lastModified": null,
     "lastSuccessAt": "2027-01-01T06:36:11.833Z",
@@ -200,7 +200,7 @@
   "clever": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.835Z",
+    "lastPolledAt": "2027-01-01T19:44:42.260Z",
     "etag": "\"739c47ac92a7a664b754cfeeb9d8f2a6\"",
     "lastModified": "Wed, 07 Aug 2024 18:51:03 GMT",
     "lastSuccessAt": "2026-06-11T02:55:10.909Z",
@@ -211,10 +211,10 @@
   "cloudflare": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.871Z",
+    "lastPolledAt": "2027-01-01T19:44:42.312Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:11.871Z",
+    "lastSuccessAt": "2027-01-01T19:44:42.312Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:11.071Z",
     "backfillDepth": 20
@@ -222,10 +222,10 @@
   "codrops": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.888Z",
+    "lastPolledAt": "2027-01-01T19:44:42.401Z",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 13:19:38 GMT",
-    "lastSuccessAt": "2026-12-31T14:19:38.575Z",
+    "lastModified": "Fri, 01 Jan 2027 10:19:47 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:42.401Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:11.137Z",
     "backfillDepth": 110
@@ -233,10 +233,10 @@
   "confluent": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.912Z",
-    "etag": "W/\"e8986b451878e97d02e8e716370f489e-ssl\"",
+    "lastPolledAt": "2027-01-01T19:44:42.414Z",
+    "etag": "W/\"726a04b6a8ef2ea77276e1d7da7616a0-ssl\"",
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:11.912Z",
+    "lastSuccessAt": "2027-01-01T19:44:42.414Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:11.247Z",
     "backfillDepth": 10
@@ -244,7 +244,7 @@
   "dan-luu": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.007Z",
+    "lastPolledAt": "2027-01-01T19:44:42.446Z",
     "etag": "W/\"6b34fcac-65347a\"",
     "lastModified": "Wed, 30 Dec 2026 12:44:28 GMT",
     "lastSuccessAt": "2026-12-30T14:04:40.127Z",
@@ -255,10 +255,10 @@
   "bumble": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.821Z",
+    "lastPolledAt": "2027-01-01T19:44:44.257Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:13.821Z",
+    "lastSuccessAt": "2027-01-01T19:44:44.257Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:13.658Z",
     "backfillDepth": 10
@@ -266,7 +266,7 @@
   "databricks": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.036Z",
+    "lastPolledAt": "2027-01-01T19:44:42.508Z",
     "etag": "W/\"0a95641492f6d0393a5e68e59ecce3d2\"",
     "lastModified": "Thu, 31 Dec 2026 02:29:18 GMT",
     "lastSuccessAt": "2026-12-31T06:01:40.453Z",
@@ -277,7 +277,7 @@
   "dave-cheney": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.084Z",
+    "lastPolledAt": "2027-01-01T19:44:42.540Z",
     "etag": "W/\"6b2cb411-27820\"",
     "lastModified": "Thu, 24 Dec 2026 05:56:33 GMT",
     "lastSuccessAt": "2026-12-24T13:41:06.884Z",
@@ -288,7 +288,7 @@
   "david-walsh": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.094Z",
+    "lastPolledAt": "2027-01-01T19:44:42.547Z",
     "etag": null,
     "lastModified": "Mon, 09 Nov 2026 02:30:15 GMT",
     "lastSuccessAt": "2026-11-09T06:06:09.444Z",
@@ -299,7 +299,7 @@
   "deliveroo": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.110Z",
+    "lastPolledAt": "2027-01-01T19:44:42.554Z",
     "etag": "W/\"6b04629c-16ce3\"",
     "lastModified": "Mon, 23 Nov 2026 15:58:20 GMT",
     "lastSuccessAt": "2026-11-23T23:46:42.917Z",
@@ -310,10 +310,10 @@
   "bbc": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:16.455Z",
+    "lastPolledAt": "2027-01-01T19:44:46.961Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:16.455Z",
+    "lastSuccessAt": "2027-01-01T19:44:46.961Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:15.776Z",
     "backfillDepth": 10
@@ -321,7 +321,7 @@
   "dennis-felsing": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.120Z",
+    "lastPolledAt": "2027-01-01T19:44:42.576Z",
     "etag": "W/\"6aa863e6-147e57\"",
     "lastModified": "Mon, 14 Sep 2026 21:15:18 GMT",
     "lastSuccessAt": "2026-09-14T21:44:58.983Z",
@@ -332,10 +332,10 @@
   "discord": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.138Z",
+    "lastPolledAt": "2027-01-01T19:44:42.608Z",
     "etag": null,
-    "lastModified": "Tue, 29 Dec 2026 19:07:35 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:12.138Z",
+    "lastModified": "Fri, 01 Jan 2027 18:39:37 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:42.608Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:16.129Z",
     "backfillDepth": 100
@@ -343,10 +343,10 @@
   "docker": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.153Z",
+    "lastPolledAt": "2027-01-01T19:44:42.661Z",
     "etag": "\"762ff553f5d2520af5dd69d1a461acfd\"",
     "lastModified": "Wed, 30 Dec 2026 16:00:13 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:12.153Z",
+    "lastSuccessAt": "2027-01-01T19:44:42.661Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:16.562Z",
     "backfillDepth": 110
@@ -354,7 +354,7 @@
   "domenico-luciani": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.257Z",
+    "lastPolledAt": "2027-01-01T19:44:42.708Z",
     "etag": "W/\"6b3598c1-61013\"",
     "lastModified": "Wed, 30 Dec 2026 23:50:25 GMT",
     "lastSuccessAt": "2027-01-01T06:36:12.257Z",
@@ -365,10 +365,10 @@
   "drew-devault": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.267Z",
+    "lastPolledAt": "2027-01-01T19:44:42.727Z",
     "etag": null,
-    "lastModified": "Thu, 24 Dec 2026 08:20:47 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:12.267Z",
+    "lastModified": "Fri, 01 Jan 2027 16:58:53 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:42.727Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:16.949Z",
     "backfillDepth": 32
@@ -376,10 +376,10 @@
   "dropbox": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.287Z",
+    "lastPolledAt": "2027-01-01T19:44:42.730Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:12.287Z",
+    "lastSuccessAt": "2027-01-01T19:44:42.730Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:17.061Z",
     "backfillDepth": 10
@@ -387,7 +387,7 @@
   "ebay": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.339Z",
+    "lastPolledAt": "2027-01-01T19:44:42.763Z",
     "etag": "\"0516702ef5c7a24836648a2c9f91ec92-gzip\"",
     "lastModified": "Tue, 29 Dec 2026 04:19:36 GMT",
     "lastSuccessAt": "2026-12-29T23:27:11.747Z",
@@ -398,10 +398,10 @@
   "eric-lippert": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.536Z",
+    "lastPolledAt": "2027-01-01T19:44:43.029Z",
     "etag": null,
-    "lastModified": "Mon, 21 Dec 2026 16:23:04 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:12.536Z",
+    "lastModified": "Mon, 21 Dec 2026 16:22:52 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:43.029Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:19.771Z",
     "backfillDepth": 110
@@ -409,7 +409,7 @@
   "erik-runyon": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.609Z",
+    "lastPolledAt": "2027-01-01T19:44:43.114Z",
     "etag": "W/\"b8baf65b03a89ab552fabe5c04704d00-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-31T23:26:59.294Z",
@@ -420,10 +420,10 @@
   "criteo": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:22.662Z",
+    "lastPolledAt": "2027-01-01T19:44:52.354Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:22.662Z",
+    "lastSuccessAt": "2027-01-01T19:44:52.354Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:19.935Z",
     "backfillDepth": 10
@@ -431,7 +431,7 @@
   "erlang-solutions": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.667Z",
+    "lastPolledAt": "2027-01-01T19:44:43.150Z",
     "etag": "\"c1a9474999dc217bb3872d9b17b72dd5\"",
     "lastModified": "Tue, 10 Nov 2026 14:46:49 GMT",
     "lastSuccessAt": "2026-11-10T23:11:02.224Z",
@@ -442,7 +442,7 @@
   "evil-martians": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.768Z",
+    "lastPolledAt": "2027-01-01T19:44:43.292Z",
     "etag": "W/\"b27002867749731527c66add0a9f580e-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2027-01-01T06:36:12.768Z",
@@ -453,7 +453,7 @@
   "facebook": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.850Z",
+    "lastPolledAt": "2027-01-01T19:44:43.332Z",
     "etag": "W/\"437ba932d9ec76687a65c82312369123\"",
     "lastModified": "Mon, 28 Dec 2026 17:00:26 GMT",
     "lastSuccessAt": "2026-12-28T17:46:55.233Z",
@@ -464,10 +464,10 @@
   "filippo-valsorda": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.880Z",
+    "lastPolledAt": "2027-01-01T19:44:43.424Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:12.880Z",
+    "lastSuccessAt": "2027-01-01T19:44:43.424Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:22.767Z",
     "backfillDepth": 10
@@ -475,10 +475,10 @@
   "freek-van-der-herten": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.035Z",
+    "lastPolledAt": "2027-01-01T19:44:43.551Z",
     "etag": null,
-    "lastModified": "Fri, 01 Jan 2027 06:36:13 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:13.035Z",
+    "lastModified": "Fri, 01 Jan 2027 19:44:43 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:43.551Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:22.887Z",
     "backfillDepth": 20
@@ -486,10 +486,10 @@
   "github": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.127Z",
+    "lastPolledAt": "2027-01-01T19:44:43.606Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:13.127Z",
+    "lastSuccessAt": "2027-01-01T19:44:43.606Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:23.598Z",
     "backfillDepth": 110
@@ -497,7 +497,7 @@
   "gleb-bahmutov": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.128Z",
+    "lastPolledAt": "2027-01-01T19:44:43.663Z",
     "etag": "W/\"6b0f8ce1-9af0e\"",
     "lastModified": "Wed, 02 Dec 2026 03:13:37 GMT",
     "lastSuccessAt": "2026-12-03T06:58:32.546Z",
@@ -508,10 +508,10 @@
   "gocardless": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.193Z",
+    "lastPolledAt": "2027-01-01T19:44:43.720Z",
     "etag": "W/\"1c8bde-1a2883fcf88\"",
     "lastModified": "Fri, 18 Dec 2026 08:23:33 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:13.193Z",
+    "lastSuccessAt": "2027-01-01T19:44:43.720Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:24.461Z",
     "backfillDepth": 500
@@ -519,7 +519,7 @@
   "gosquared": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.299Z",
+    "lastPolledAt": "2027-01-01T19:44:43.795Z",
     "etag": "\"324377b7261cc3a4beb1611901edd124\"",
     "lastModified": "Wed, 11 Mar 2026 15:47:53 GMT",
     "lastSuccessAt": "2026-06-11T02:55:24.604Z",
@@ -530,7 +530,7 @@
   "graham-king": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.482Z",
+    "lastPolledAt": "2027-01-01T19:44:44.021Z",
     "etag": "\"68a9ff14-189a7\"",
     "lastModified": "Sat, 23 Aug 2025 17:49:08 GMT",
     "lastSuccessAt": "2026-06-11T02:55:26.607Z",
@@ -541,10 +541,10 @@
   "blinkit": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.525Z",
+    "lastPolledAt": "2027-01-01T19:44:44.214Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:13.525Z",
+    "lastSuccessAt": "2027-01-01T19:44:44.214Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:26.797Z",
     "backfillDepth": 10
@@ -552,10 +552,10 @@
   "eric-elliot": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:25.359Z",
+    "lastPolledAt": "2027-01-01T19:44:55.159Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:25.359Z",
+    "lastSuccessAt": "2027-01-01T19:44:55.159Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:27.009Z",
     "backfillDepth": 10
@@ -563,10 +563,10 @@
   "guardian": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.926Z",
-    "etag": "W/\"hash-226423422241717562\"",
+    "lastPolledAt": "2027-01-01T19:44:44.461Z",
+    "etag": "W/\"hash142102636694282316\"",
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:13.926Z",
+    "lastSuccessAt": "2027-01-01T19:44:44.461Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:28.013Z",
     "backfillDepth": 20
@@ -574,10 +574,10 @@
   "haptik": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.955Z",
+    "lastPolledAt": "2027-01-01T19:44:44.468Z",
     "etag": "W/\"8ff16109a6f1b4634f8ccec93f4354de\"",
     "lastModified": "Thu, 15 Oct 2026 08:03:47 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:13.955Z",
+    "lastSuccessAt": "2027-01-01T19:44:44.468Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:28.678Z",
     "backfillDepth": 10
@@ -585,7 +585,7 @@
   "hashrocket": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:14.177Z",
+    "lastPolledAt": "2027-01-01T19:44:44.610Z",
     "etag": "W/\"c746ccf6eb9a4b9b011ebf3e1f21e127\"",
     "lastModified": "Sat, 14 Mar 2026 14:07:48 GMT",
     "lastSuccessAt": "2026-06-11T02:55:28.690Z",
@@ -596,10 +596,10 @@
   "hayden-james": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:14.249Z",
-    "etag": "W/\"4407a5ceb222893a91e776859b63b3fb\"",
-    "lastModified": "Sun, 27 Dec 2026 16:42:47 GMT",
-    "lastSuccessAt": "2026-12-28T06:01:34.491Z",
+    "lastPolledAt": "2027-01-01T19:44:44.767Z",
+    "etag": "W/\"5e059394b3b03f18d2f91b353d69e514\"",
+    "lastModified": "Fri, 01 Jan 2027 12:32:18 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:44.767Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:29.047Z",
     "backfillDepth": 20
@@ -607,7 +607,7 @@
   "henrik-lau-eriksson": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:14.446Z",
+    "lastPolledAt": "2027-01-01T19:44:45.233Z",
     "etag": "W/\"66efe650-26854\"",
     "lastModified": "Sun, 22 Sep 2024 09:41:36 GMT",
     "lastSuccessAt": "2026-06-11T02:55:29.086Z",
@@ -618,10 +618,10 @@
   "expedia": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:28.003Z",
+    "lastPolledAt": "2027-01-01T19:44:57.837Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:28.003Z",
+    "lastSuccessAt": "2027-01-01T19:44:57.837Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:29.447Z",
     "backfillDepth": 10
@@ -629,10 +629,10 @@
   "henrik-warne": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:14.470Z",
+    "lastPolledAt": "2027-01-01T19:44:45.367Z",
     "etag": null,
-    "lastModified": "Wed, 09 Dec 2026 01:05:07 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:14.470Z",
+    "lastModified": "Wed, 09 Dec 2026 01:05:22 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:45.367Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:29.506Z",
     "backfillDepth": 107
@@ -640,7 +640,7 @@
   "hostinger": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:14.606Z",
+    "lastPolledAt": "2027-01-01T19:44:45.486Z",
     "etag": "\"c2ad2e4b23e3efa533cdd61a625a4bc5-gzip\"",
     "lastModified": "Thu, 24 Dec 2026 15:05:47 GMT",
     "lastSuccessAt": "2026-12-24T22:45:21.973Z",
@@ -651,10 +651,10 @@
   "feedzai": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:30.615Z",
+    "lastPolledAt": "2027-01-01T19:45:00.698Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:30.615Z",
+    "lastSuccessAt": "2027-01-01T19:45:00.698Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:31.665Z",
     "backfillDepth": 10
@@ -662,7 +662,7 @@
   "ilya-grigorik": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:14.698Z",
+    "lastPolledAt": "2027-01-01T19:44:45.632Z",
     "etag": "W/\"ab2a-7IxgQ+GTzTnm85REhHqaTFA1t94\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-27T22:06:41.285Z",
@@ -673,10 +673,10 @@
   "jane-street": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:14.753Z",
-    "etag": "\"6b36c1b3-1272c\"",
-    "lastModified": "Thu, 31 Dec 2026 20:57:23 GMT",
-    "lastSuccessAt": "2026-12-31T23:27:02.021Z",
+    "lastPolledAt": "2027-01-01T19:44:45.676Z",
+    "etag": "\"6b37c077-1272c\"",
+    "lastModified": "Fri, 01 Jan 2027 15:04:23 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:45.676Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:33.364Z",
     "backfillDepth": 100
@@ -684,7 +684,7 @@
   "jeff-atwood": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.002Z",
+    "lastPolledAt": "2027-01-01T19:44:45.708Z",
     "etag": "W/\"389c4-d9XDbwuZVnTQ7LLnU8Qy0eIbrIc\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-31T06:01:43.090Z",
@@ -695,10 +695,10 @@
   "groupon": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:33.321Z",
+    "lastPolledAt": "2027-01-01T19:45:03.452Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:33.321Z",
+    "lastSuccessAt": "2027-01-01T19:45:03.452Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:33.795Z",
     "backfillDepth": 10
@@ -706,7 +706,7 @@
   "jeremy-kun": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.095Z",
+    "lastPolledAt": "2027-01-01T19:44:45.838Z",
     "etag": "W/\"d6af2c5a8ecd9416674b54d9114577da-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-16T05:52:17.357Z",
@@ -717,10 +717,10 @@
   "jerry-gamblin": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.173Z",
-    "etag": "W/\"2ed8b886426ebecb65e4e87837a6b3dd\"",
-    "lastModified": "Sun, 06 Dec 2026 20:11:49 GMT",
-    "lastSuccessAt": "2026-12-06T20:21:25.172Z",
+    "lastPolledAt": "2027-01-01T19:44:45.962Z",
+    "etag": "W/\"b8df1715fe075c4f46914b0eb4c47ce2\"",
+    "lastModified": "Fri, 01 Jan 2027 15:08:09 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:45.962Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:34.524Z",
     "backfillDepth": 110
@@ -728,7 +728,7 @@
   "jesal-gadhia": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.260Z",
+    "lastPolledAt": "2027-01-01T19:44:46.255Z",
     "etag": "W/\"6b32f094-973e\"",
     "lastModified": "Mon, 28 Dec 2026 23:28:20 GMT",
     "lastSuccessAt": "2027-01-01T06:36:15.260Z",
@@ -739,7 +739,7 @@
   "joe-nelson": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.413Z",
+    "lastPolledAt": "2027-01-01T19:44:46.813Z",
     "etag": null,
     "lastModified": "Mon, 22 Jun 2026 15:22:39 GMT",
     "lastSuccessAt": "2026-07-04T19:33:58.099Z",
@@ -750,10 +750,10 @@
   "jon-skeet": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.464Z",
+    "lastPolledAt": "2027-01-01T19:44:47.034Z",
     "etag": null,
-    "lastModified": "Mon, 28 Dec 2026 10:45:02 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:15.464Z",
+    "lastModified": "Mon, 28 Dec 2026 10:44:53 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:47.034Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:36.118Z",
     "backfillDepth": 110
@@ -761,10 +761,10 @@
   "helpshift": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:35.935Z",
+    "lastPolledAt": "2027-01-01T19:45:06.134Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:35.935Z",
+    "lastSuccessAt": "2027-01-01T19:45:06.134Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:36.230Z",
     "backfillDepth": 10
@@ -772,7 +772,7 @@
   "jonathan-snook": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.574Z",
+    "lastPolledAt": "2027-01-01T19:44:47.106Z",
     "lastError": null,
     "etag": "\"7e75-663bdd571464f\"",
     "lastModified": "Tue, 29 Dec 2026 04:00:41 GMT",
@@ -783,7 +783,7 @@
   "jooq": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.805Z",
+    "lastPolledAt": "2027-01-01T19:44:47.171Z",
     "etag": "W/\"9d60be625f327b7db3cfe112cfb73c89\"",
     "lastModified": "Thu, 07 May 2026 11:26:46 GMT",
     "lastSuccessAt": "2026-06-11T02:55:36.736Z",
@@ -794,7 +794,7 @@
   "josh-sherman": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.837Z",
+    "lastPolledAt": "2027-01-01T19:44:47.285Z",
     "etag": "W/\"3755b29236f80d9927a2cef75b2ebf76\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-27T22:06:42.311Z",
@@ -805,7 +805,7 @@
   "julia-evans": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.960Z",
+    "lastPolledAt": "2027-01-01T19:44:47.501Z",
     "etag": "W/\"7bea057597c116806f9f509cea1e1fdb-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-11-04T23:34:28.322Z",
@@ -816,7 +816,7 @@
   "k-harrison": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:15.996Z",
+    "lastPolledAt": "2027-01-01T19:44:47.517Z",
     "etag": "W/\"6b2d58fd-2106e\"",
     "lastModified": "Thu, 24 Dec 2026 17:40:13 GMT",
     "lastSuccessAt": "2026-12-24T22:45:22.831Z",
@@ -827,10 +827,10 @@
   "housing-com": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:38.557Z",
+    "lastPolledAt": "2027-01-01T19:45:08.826Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:38.557Z",
+    "lastSuccessAt": "2027-01-01T19:45:08.826Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:38.059Z",
     "backfillDepth": 10
@@ -838,7 +838,7 @@
   "kevin-burke": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:16.175Z",
+    "lastPolledAt": "2027-01-01T19:44:47.609Z",
     "etag": "\"ba07d3d3c7c3d62afd4bdfb5458313f2\"",
     "lastModified": "Mon, 14 Dec 2026 22:08:09 GMT",
     "lastSuccessAt": "2026-12-15T09:58:52.509Z",
@@ -849,7 +849,7 @@
   "kogan-com": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:16.556Z",
+    "lastPolledAt": "2027-01-01T19:44:48.188Z",
     "etag": "W/\"1b9d18b4cf3b638c1518945f934adc64\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-29T01:45:55.483Z",
@@ -860,7 +860,7 @@
   "kotlin": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:16.976Z",
+    "lastPolledAt": "2027-01-01T19:44:48.571Z",
     "etag": "\"f18f9645157a33b2049173bbbe2d6ec1\"",
     "lastModified": "Tue, 29 Dec 2026 16:37:37 GMT",
     "lastSuccessAt": "2026-12-29T23:27:17.637Z",
@@ -871,7 +871,7 @@
   "kyle-kingsbury": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:16.978Z",
+    "lastPolledAt": "2027-01-01T19:44:48.622Z",
     "etag": "7f35bed55921636bc9d8046ac6a3d2f6ad07f360",
     "lastModified": null,
     "lastSuccessAt": "2026-12-10T14:17:22.518Z",
@@ -882,10 +882,10 @@
   "jobteaser": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:41.389Z",
+    "lastPolledAt": "2027-01-01T19:45:11.509Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:41.389Z",
+    "lastSuccessAt": "2027-01-01T19:45:11.509Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:40.610Z",
     "backfillDepth": 10
@@ -893,10 +893,10 @@
   "laravel": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:17.001Z",
-    "etag": "\"6b3743b6-4008\"",
-    "lastModified": "Fri, 01 Jan 2027 06:12:06 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:17.001Z",
+    "lastPolledAt": "2027-01-01T19:44:48.723Z",
+    "etag": "\"6b380183-405d\"",
+    "lastModified": "Fri, 01 Jan 2027 19:41:55 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:48.723Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:40.863Z",
     "backfillDepth": 5
@@ -904,7 +904,7 @@
   "luciano-mammino": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:17.119Z",
+    "lastPolledAt": "2027-01-01T19:44:48.758Z",
     "etag": "W/\"6b36f48a-4c56d8\"",
     "lastModified": "Fri, 01 Jan 2027 00:34:18 GMT",
     "lastSuccessAt": "2027-01-01T06:36:17.119Z",
@@ -915,10 +915,10 @@
   "maptiler": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:17.499Z",
+    "lastPolledAt": "2027-01-01T19:44:48.948Z",
     "etag": "W/\"2519b-1a28a231648\"",
     "lastModified": "Fri, 18 Dec 2026 17:11:25 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:17.499Z",
+    "lastSuccessAt": "2027-01-01T19:44:48.948Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:41.698Z",
     "backfillDepth": 236
@@ -926,7 +926,7 @@
   "marcelo-rinesi": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:17.658Z",
+    "lastPolledAt": "2027-01-01T19:44:49.487Z",
     "etag": null,
     "lastModified": "Wed, 30 Dec 2026 15:29:07 GMT",
     "lastSuccessAt": "2026-12-30T23:30:32.227Z",
@@ -937,10 +937,10 @@
   "martin-fowler": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:17.677Z",
-    "etag": "\"2fa73-663654395c740\"",
-    "lastModified": "Thu, 24 Dec 2026 18:20:37 GMT",
-    "lastSuccessAt": "2026-12-24T22:45:24.802Z",
+    "lastPolledAt": "2027-01-01T19:44:49.634Z",
+    "etag": "\"2fa78-664023b11d300\"",
+    "lastModified": "Fri, 01 Jan 2027 13:36:44 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:49.634Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:42.374Z",
     "backfillDepth": 28
@@ -948,7 +948,7 @@
   "mary-rose-cook": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:17.813Z",
+    "lastPolledAt": "2027-01-01T19:44:49.668Z",
     "etag": "W/\"6b36b39f-92c1\"",
     "lastModified": "Thu, 31 Dec 2026 19:57:19 GMT",
     "lastSuccessAt": "2026-12-31T23:27:07.089Z",
@@ -959,7 +959,7 @@
   "matt-aimonetti": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:17.927Z",
+    "lastPolledAt": "2027-01-01T19:44:49.854Z",
     "etag": "W/\"b4b92c8cb1dd729a52d452bcb4b5f934-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-11-07T05:49:01.141Z",
@@ -970,7 +970,7 @@
   "matt-cutts": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:17.993Z",
+    "lastPolledAt": "2027-01-01T19:44:50.010Z",
     "etag": "\"273df2e9bb06890792ea0c854cbcd56c\"",
     "lastModified": null,
     "lastSuccessAt": "2026-06-11T02:55:43.382Z",
@@ -981,10 +981,10 @@
   "matthew-green": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.110Z",
+    "lastPolledAt": "2027-01-01T19:44:50.038Z",
     "etag": null,
-    "lastModified": "Sat, 26 Dec 2026 15:16:48 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:18.110Z",
+    "lastModified": "Sat, 26 Dec 2026 15:16:55 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:50.038Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:43.711Z",
     "backfillDepth": 110
@@ -992,10 +992,10 @@
   "kirill-shevchenko": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:44.078Z",
+    "lastPolledAt": "2027-01-01T19:45:14.297Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:44.078Z",
+    "lastSuccessAt": "2027-01-01T19:45:14.297Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:43.789Z",
     "backfillDepth": 10
@@ -1003,10 +1003,10 @@
   "medium": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.218Z",
+    "lastPolledAt": "2027-01-01T19:44:50.056Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:18.218Z",
+    "lastSuccessAt": "2027-01-01T19:44:50.056Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:44.011Z",
     "backfillDepth": 10
@@ -1014,7 +1014,7 @@
   "microsoft-python-engineering": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.307Z",
+    "lastPolledAt": "2027-01-01T19:44:50.133Z",
     "etag": "W/\"fdceb31bf69cc94dcdece4656653c6cd\"",
     "lastModified": "Tue, 22 Dec 2026 23:24:36 GMT",
     "lastSuccessAt": "2026-12-23T13:35:13.255Z",
@@ -1025,11 +1025,11 @@
   "monica-dinculescu": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.324Z",
+    "lastPolledAt": "2027-01-01T19:44:50.149Z",
     "lastError": null,
-    "etag": "W/\"6b32d54e-c54ee\"",
-    "lastModified": "Mon, 28 Dec 2026 21:31:58 GMT",
-    "lastSuccessAt": "2026-12-31T14:19:46.011Z",
+    "etag": "W/\"6b32d54c-c54ee\"",
+    "lastModified": "Mon, 28 Dec 2026 21:31:56 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:50.149Z",
     "backfilledAt": "2026-06-11T02:58:30.877Z",
     "backfillDepth": 76
   },
@@ -1047,7 +1047,7 @@
   "mozilla-hacks": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.551Z",
+    "lastPolledAt": "2027-01-01T19:44:50.181Z",
     "etag": "\"96c4593ca1f564757a09b63a9c563900\"",
     "lastModified": "Mon, 24 Aug 2026 15:50:35 GMT",
     "lastSuccessAt": "2026-08-24T18:53:39.532Z",
@@ -1058,7 +1058,7 @@
   "nelson-elhage": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.693Z",
+    "lastPolledAt": "2027-01-01T19:44:50.435Z",
     "etag": "W/\"5b2ae9eec2e293572f6ae5a000bd0161-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-11-04T23:34:31.386Z",
@@ -1069,7 +1069,7 @@
   "nic-raboy": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.731Z",
+    "lastPolledAt": "2027-01-01T19:44:50.569Z",
     "etag": "W/\"f8f79632054feb991e9cdbd9bfa81bf3-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-11-04T14:21:55.011Z",
@@ -1080,7 +1080,7 @@
   "nordic-apis": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.853Z",
+    "lastPolledAt": "2027-01-01T19:44:50.610Z",
     "etag": "\"91a5a98957d1f5febc0d037fed3ff7e6\"",
     "lastModified": "Wed, 30 Dec 2026 08:00:00 GMT",
     "lastSuccessAt": "2026-12-30T14:04:48.143Z",
@@ -1091,7 +1091,7 @@
   "nvidia": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.892Z",
+    "lastPolledAt": "2027-01-01T19:44:50.733Z",
     "etag": "\"20e01cd95a3e1972a363b99e09d53474-gzip\"",
     "lastModified": "Thu, 31 Dec 2026 00:25:24 GMT",
     "lastSuccessAt": "2026-12-31T06:01:46.856Z",
@@ -1102,10 +1102,10 @@
   "octo-technology": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.952Z",
-    "etag": "W/\"f5a75a0395e66da6d67c8b0828583a3b\"",
-    "lastModified": "Wed, 30 Dec 2026 16:35:31 GMT",
-    "lastSuccessAt": "2026-12-30T23:30:34.035Z",
+    "lastPolledAt": "2027-01-01T19:44:50.735Z",
+    "etag": "W/\"44776e66d9452e20128d4693f9a5e301\"",
+    "lastModified": "Fri, 01 Jan 2027 14:15:46 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:50.735Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:47.601Z",
     "backfillDepth": 10
@@ -1113,7 +1113,7 @@
   "okta": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.964Z",
+    "lastPolledAt": "2027-01-01T19:44:50.903Z",
     "etag": "W/\"2c49067c9f43cdc99fa58ea6a01d665f\"",
     "lastModified": "Mon, 21 Dec 2026 15:17:51 GMT",
     "lastSuccessAt": "2026-12-22T00:24:13.963Z",
@@ -1124,10 +1124,10 @@
   "ole-begemann": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:19.061Z",
-    "etag": "\"40598-647a52a7e7019-gzip\"",
-    "lastModified": "Mon, 05 Jan 2026 14:49:28 GMT",
-    "lastSuccessAt": "2026-06-11T02:55:49.094Z",
+    "lastPolledAt": "2027-01-01T19:44:50.921Z",
+    "etag": "\"40598-664023e19ede5-gzip\"",
+    "lastModified": "Fri, 01 Jan 2027 13:37:34 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:50.921Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:49.094Z",
     "backfillDepth": 20
@@ -1135,7 +1135,7 @@
   "net": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:18.724Z",
+    "lastPolledAt": "2027-01-01T19:44:50.549Z",
     "etag": "W/\"0fd707850c431dce51a3ca3bc3937db8\"",
     "lastModified": "Tue, 22 Dec 2026 22:31:05 GMT",
     "lastSuccessAt": "2026-12-22T22:56:55.970Z",
@@ -1146,7 +1146,7 @@
   "opendns": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:19.136Z",
+    "lastPolledAt": "2027-01-01T19:44:50.951Z",
     "etag": "\"56d2be672ed88f17256018fa6c4fbd66\"",
     "lastModified": "Tue, 06 Oct 2026 16:31:48 GMT",
     "lastSuccessAt": "2026-10-06T18:17:44.287Z",
@@ -1157,10 +1157,10 @@
   "palantir": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:19.148Z",
+    "lastPolledAt": "2027-01-01T19:44:50.974Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:19.148Z",
+    "lastSuccessAt": "2027-01-01T19:44:50.974Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:50.256Z",
     "backfillDepth": 10
@@ -1168,7 +1168,7 @@
   "paul-lewis": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:19.310Z",
+    "lastPolledAt": "2027-01-01T19:44:51.039Z",
     "etag": "W/\"6ad68364-1133\"",
     "lastModified": "Mon, 19 Oct 2026 20:53:56 GMT",
     "lastSuccessAt": "2026-10-19T22:16:55.279Z",
@@ -1179,10 +1179,10 @@
   "paypal": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:46.654Z",
+    "lastPolledAt": "2027-01-01T19:45:17.114Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:46.654Z",
+    "lastSuccessAt": "2027-01-01T19:45:17.114Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:51.304Z",
     "backfillDepth": 10
@@ -1190,10 +1190,10 @@
   "philip-walton": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:19.357Z",
+    "lastPolledAt": "2027-01-01T19:44:51.231Z",
     "etag": null,
     "lastModified": "Sat, 26 Dec 2026 12:14:29 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:19.357Z",
+    "lastSuccessAt": "2027-01-01T19:44:51.231Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:53.034Z",
     "backfillDepth": 44
@@ -1201,10 +1201,10 @@
   "postmark": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:22.860Z",
+    "lastPolledAt": "2027-01-01T19:44:52.660Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:22.860Z",
+    "lastSuccessAt": "2027-01-01T19:44:52.660Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:54.096Z",
     "backfillDepth": 10
@@ -1212,10 +1212,10 @@
   "pinterest": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:49.264Z",
+    "lastPolledAt": "2027-01-01T19:45:19.811Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:49.264Z",
+    "lastSuccessAt": "2027-01-01T19:45:19.811Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:54.499Z",
     "backfillDepth": 10
@@ -1223,10 +1223,10 @@
   "pubnub": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:22.971Z",
+    "lastPolledAt": "2027-01-01T19:44:52.988Z",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 12:01:31 GMT",
-    "lastSuccessAt": "2026-12-31T14:19:49.210Z",
+    "lastModified": "Fri, 01 Jan 2027 19:44:53 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:52.988Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:55.159Z",
     "backfillDepth": 500
@@ -1234,7 +1234,7 @@
   "ray-wenderlich": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:23.043Z",
+    "lastPolledAt": "2027-01-01T19:44:53.224Z",
     "etag": "W/\"262bdced239602f36f4aedc851b3fd4e\"",
     "lastModified": null,
     "lastSuccessAt": "2026-11-20T20:00:06.270Z",
@@ -1245,7 +1245,7 @@
   "rea-group": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:23.491Z",
+    "lastPolledAt": "2027-01-01T19:44:53.962Z",
     "etag": null,
     "lastModified": "Thu, 31 Dec 2026 20:55:27 GMT",
     "lastSuccessAt": "2026-12-31T23:27:11.021Z",
@@ -1256,7 +1256,7 @@
   "raymond-chen": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:23.456Z",
+    "lastPolledAt": "2027-01-01T19:44:53.941Z",
     "etag": "W/\"0fd707850c431dce51a3ca3bc3937db8\"",
     "lastModified": "Tue, 22 Dec 2026 22:31:05 GMT",
     "lastSuccessAt": "2026-12-22T22:56:58.387Z",
@@ -1267,10 +1267,10 @@
   "real-python": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:24.446Z",
+    "lastPolledAt": "2027-01-01T19:44:54.757Z",
     "etag": null,
-    "lastModified": "Fri, 01 Jan 2027 06:34:58 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:24.446Z",
+    "lastModified": "Fri, 01 Jan 2027 19:41:38 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:54.757Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:57.275Z",
     "backfillDepth": 50
@@ -1278,10 +1278,10 @@
   "postman": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:51.868Z",
+    "lastPolledAt": "2027-01-01T19:45:22.506Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:51.868Z",
+    "lastSuccessAt": "2027-01-01T19:45:22.506Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:57.676Z",
     "backfillDepth": 10
@@ -1289,7 +1289,7 @@
   "risingstack": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:24.543Z",
+    "lastPolledAt": "2027-01-01T19:44:54.878Z",
     "etag": null,
     "lastModified": "Mon, 03 Aug 2026 06:37:45 GMT",
     "lastSuccessAt": "2026-08-03T15:10:50.958Z",
@@ -1300,10 +1300,10 @@
   "rob-allen": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:24.881Z",
-    "etag": "W/\"6b36ecc9-ab2f\"",
-    "lastModified": "Fri, 01 Jan 2027 00:01:13 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:24.881Z",
+    "lastPolledAt": "2027-01-01T19:44:55.338Z",
+    "etag": "W/\"6b37762d-ab30\"",
+    "lastModified": "Fri, 01 Jan 2027 09:47:25 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:55.338Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:58.652Z",
     "backfillDepth": 110
@@ -1311,7 +1311,7 @@
   "robin-ward": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:25.494Z",
+    "lastPolledAt": "2027-01-01T19:44:56.063Z",
     "etag": "W/\"a3c2be057313b5beaed3fa47fa4cef91-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-11-05T19:52:34.567Z",
@@ -1322,7 +1322,7 @@
   "rosehosting": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:25.502Z",
+    "lastPolledAt": "2027-01-01T19:44:56.279Z",
     "etag": "W/\"6a89f8c5034f9c298763861e15638348\"",
     "lastModified": "Wed, 02 Dec 2026 18:30:00 GMT",
     "lastSuccessAt": "2026-12-30T23:30:39.414Z",
@@ -1333,7 +1333,7 @@
   "ruslan-spivak": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:25.580Z",
+    "lastPolledAt": "2027-01-01T19:44:56.376Z",
     "etag": "W/\"69e61539-197649\"",
     "lastModified": "Mon, 20 Apr 2026 11:59:53 GMT",
     "lastSuccessAt": "2026-06-11T02:55:59.278Z",
@@ -1344,7 +1344,7 @@
   "rust": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:25.766Z",
+    "lastPolledAt": "2027-01-01T19:44:56.388Z",
     "etag": "W/\"6b3266ac-2f8df\"",
     "lastModified": "Mon, 28 Dec 2026 13:39:56 GMT",
     "lastSuccessAt": "2026-12-31T14:19:52.487Z",
@@ -1355,7 +1355,7 @@
   "schakko": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:25.828Z",
+    "lastPolledAt": "2027-01-01T19:44:56.452Z",
     "etag": "\"23a1c1d0d7f7cef70d09d55cf80537a9\"",
     "lastModified": "Wed, 21 May 2025 08:14:43 GMT",
     "lastSuccessAt": "2026-06-11T02:55:59.625Z",
@@ -1366,10 +1366,10 @@
   "serverless": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:25.943Z",
+    "lastPolledAt": "2027-01-01T19:44:56.672Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:25.943Z",
+    "lastSuccessAt": "2027-01-01T19:44:56.672Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:55:59.853Z",
     "backfillDepth": 423
@@ -1377,10 +1377,10 @@
   "sitepoint": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:26.229Z",
+    "lastPolledAt": "2027-01-01T19:44:57.095Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:26.229Z",
+    "lastSuccessAt": "2027-01-01T19:44:57.095Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:00.436Z",
     "backfillDepth": 100
@@ -1388,7 +1388,7 @@
   "slack": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:26.405Z",
+    "lastPolledAt": "2027-01-01T19:44:57.139Z",
     "etag": "W/\"6d6531d50059308508443f31b2e6a328\"",
     "lastModified": "Wed, 09 Dec 2026 21:26:28 GMT",
     "lastSuccessAt": "2026-12-10T14:17:31.672Z",
@@ -1399,7 +1399,7 @@
   "small-improvements": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:26.526Z",
+    "lastPolledAt": "2027-01-01T19:44:57.329Z",
     "etag": "W/\"d23fc46e5aafcd8ef1e36a559457f417\"",
     "lastModified": "Tue, 12 May 2026 13:59:59 GMT",
     "lastSuccessAt": "2026-06-11T02:56:01.515Z",
@@ -1410,7 +1410,7 @@
   "soundcloud": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:26.626Z",
+    "lastPolledAt": "2027-01-01T19:44:57.426Z",
     "etag": "W/\"6ac70d85-318103\"",
     "lastModified": "Thu, 08 Oct 2026 03:27:01 GMT",
     "lastSuccessAt": "2026-10-08T05:52:47.430Z",
@@ -1421,10 +1421,10 @@
   "spotify": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:26.924Z",
+    "lastPolledAt": "2027-01-01T19:44:57.960Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:26.924Z",
+    "lastSuccessAt": "2027-01-01T19:44:57.960Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:02.097Z",
     "backfillDepth": 5
@@ -1432,7 +1432,7 @@
   "squarespace": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:27.157Z",
+    "lastPolledAt": "2027-01-01T19:44:58.094Z",
     "etag": "W/\"20b9ff2cf47477d31f481e8592a58cb5\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-29T01:46:05.194Z",
@@ -1443,10 +1443,10 @@
   "srinivas-tamada": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:27.295Z",
+    "lastPolledAt": "2027-01-01T19:44:58.198Z",
     "etag": null,
     "lastModified": "Sun, 27 Dec 2026 20:28:12 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:27.295Z",
+    "lastSuccessAt": "2027-01-01T19:44:58.198Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:03.307Z",
     "backfillDepth": 25
@@ -1454,10 +1454,10 @@
   "stack-overflow": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:27.364Z",
-    "etag": "W/\"38ae6e4b6fcc8bf809073c5e6f1c93fe-ssl\"",
+    "lastPolledAt": "2027-01-01T19:44:58.342Z",
+    "etag": "W/\"8b76d930cef2147898db6dbb0d9328cf-ssl\"",
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:27.364Z",
+    "lastSuccessAt": "2027-01-01T19:44:58.342Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:03.912Z",
     "backfillDepth": 40
@@ -1465,10 +1465,10 @@
   "stanko-tadic": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:27.632Z",
-    "etag": "W/\"6b3027e9-188654\"",
-    "lastModified": "Sat, 26 Dec 2026 20:47:37 GMT",
-    "lastSuccessAt": "2026-12-30T23:30:41.873Z",
+    "lastPolledAt": "2027-01-01T19:44:58.476Z",
+    "etag": "W/\"6b3027e3-188654\"",
+    "lastModified": "Sat, 26 Dec 2026 20:47:31 GMT",
+    "lastSuccessAt": "2027-01-01T19:44:58.476Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:04.346Z",
     "backfillDepth": 185
@@ -1476,10 +1476,10 @@
   "steve-bellovin": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:27.728Z",
+    "lastPolledAt": "2027-01-01T19:44:58.503Z",
     "etag": "\"aa0f-661d6c27afe80-gzip\"",
     "lastModified": "Fri, 04 Dec 2026 22:54:34 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:27.728Z",
+    "lastSuccessAt": "2027-01-01T19:44:58.503Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:05.028Z",
     "backfillDepth": 10
@@ -1487,10 +1487,10 @@
   "strava": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:54.480Z",
+    "lastPolledAt": "2027-01-01T19:45:25.280Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:54.480Z",
+    "lastSuccessAt": "2027-01-01T19:45:25.280Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:05.872Z",
     "backfillDepth": 10
@@ -1498,10 +1498,10 @@
   "stripe": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:27.992Z",
+    "lastPolledAt": "2027-01-01T19:44:58.786Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:27.992Z",
+    "lastSuccessAt": "2027-01-01T19:44:58.786Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:05.884Z",
     "backfillDepth": 10
@@ -1509,10 +1509,10 @@
   "surveymonkey": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:28.092Z",
+    "lastPolledAt": "2027-01-01T19:44:58.935Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:28.092Z",
+    "lastSuccessAt": "2027-01-01T19:44:58.935Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:05.896Z",
     "backfillDepth": 10
@@ -1520,10 +1520,10 @@
   "swizec-teller": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:28.353Z",
+    "lastPolledAt": "2027-01-01T19:44:59.345Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:28.353Z",
+    "lastSuccessAt": "2027-01-01T19:44:59.345Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:06.130Z",
     "backfillDepth": 50
@@ -1531,7 +1531,7 @@
   "tania-rascia": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:28.850Z",
+    "lastPolledAt": "2027-01-01T19:45:00.973Z",
     "etag": "W/\"75db125ebc0c7da8e7e6099c3e02d7c2-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-11-04T23:34:40.125Z",
@@ -1542,10 +1542,10 @@
   "thoughtbot": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:29.001Z",
-    "etag": "\"6b374964-8125\"",
-    "lastModified": "Fri, 01 Jan 2027 06:36:20 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:29.001Z",
+    "lastPolledAt": "2027-01-01T19:45:01.069Z",
+    "etag": "\"6b37fed4-8125\"",
+    "lastModified": "Fri, 01 Jan 2027 19:30:28 GMT",
+    "lastSuccessAt": "2027-01-01T19:45:01.069Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:06.712Z",
     "backfillDepth": 3
@@ -1553,10 +1553,10 @@
   "timescale": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:30.821Z",
+    "lastPolledAt": "2027-01-01T19:45:01.924Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:30.821Z",
+    "lastSuccessAt": "2027-01-01T19:45:01.924Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:07.316Z",
     "backfillDepth": 1
@@ -1564,7 +1564,7 @@
   "toptal": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:33.435Z",
+    "lastPolledAt": "2027-01-01T19:45:03.633Z",
     "etag": "W/\"26f095fe09f6b2d6f845b5bd7535ada1\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-22T13:52:15.515Z",
@@ -1575,10 +1575,10 @@
   "twilio": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:33.533Z",
-    "etag": "\"6006-663eef50b044e-gzip\"",
-    "lastModified": "Thu, 31 Dec 2026 14:37:04 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:33.533Z",
+    "lastPolledAt": "2027-01-01T19:45:03.765Z",
+    "etag": "W/\"6006-663f9808beece-gzip\"",
+    "lastModified": "Fri, 01 Jan 2027 03:11:54 GMT",
+    "lastSuccessAt": "2027-01-01T19:45:03.765Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:08.272Z",
     "backfillDepth": 30
@@ -1586,7 +1586,7 @@
   "una-kravets": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:33.877Z",
+    "lastPolledAt": "2027-01-01T19:45:04.317Z",
     "etag": "W/\"3a8c89af7c0121fea10c0d8622d6f050\"",
     "lastModified": "Mon, 22 Jun 2026 22:13:33 GMT",
     "lastSuccessAt": "2026-06-23T01:13:18.307Z",
@@ -1597,7 +1597,7 @@
   "vlad-mihalcea": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:34.419Z",
+    "lastPolledAt": "2027-01-01T19:45:04.995Z",
     "etag": "W/\"8db2f4b199f505c2e788a98e60faa675\"",
     "lastModified": "Thu, 31 Dec 2026 08:51:12 GMT",
     "lastSuccessAt": "2026-12-31T14:20:01.518Z",
@@ -1608,10 +1608,10 @@
   "thumbtack": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:59.726Z",
+    "lastPolledAt": "2027-01-01T19:45:30.877Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:59.726Z",
+    "lastSuccessAt": "2027-01-01T19:45:30.877Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:09.176Z",
     "backfillDepth": 10
@@ -1619,7 +1619,7 @@
   "zach-holman": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:34.545Z",
+    "lastPolledAt": "2027-01-01T19:45:05.237Z",
     "etag": "W/\"6b10704a-f3ae\"",
     "lastModified": "Wed, 02 Dec 2026 19:23:54 GMT",
     "lastSuccessAt": "2026-12-03T06:58:54.257Z",
@@ -1630,10 +1630,10 @@
   "zendesk": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:34.754Z",
+    "lastPolledAt": "2027-01-01T19:45:05.548Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:34.754Z",
+    "lastSuccessAt": "2027-01-01T19:45:05.548Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:10.220Z",
     "backfillDepth": 10
@@ -1641,10 +1641,10 @@
   "bytebytego": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:35.009Z",
-    "etag": "W/\"1179bd-RqUE83DIv27rOAFdgRki8SoladY\"",
+    "lastPolledAt": "2027-01-01T19:45:06.245Z",
+    "etag": "W/\"1171fc-kESrt4jQJD3v5r0Sd2rtJNPMeto\"",
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:35.009Z",
+    "lastSuccessAt": "2027-01-01T19:45:06.245Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:11.104Z",
     "backfillDepth": 20
@@ -1652,10 +1652,10 @@
   "citus-data": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:36.057Z",
+    "lastPolledAt": "2027-01-01T19:45:06.428Z",
     "etag": "W/\"43482512\"",
     "lastModified": "Wed, 16 Dec 2026 08:34:39 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:36.057Z",
+    "lastSuccessAt": "2027-01-01T19:45:06.428Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:11.734Z",
     "backfillDepth": 6
@@ -1663,10 +1663,10 @@
   "aws-architecture": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:36.183Z",
+    "lastPolledAt": "2027-01-01T19:45:06.746Z",
     "etag": null,
-    "lastModified": "Wed, 30 Dec 2026 18:17:21 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:36.183Z",
+    "lastModified": "Wed, 30 Dec 2026 18:17:22 GMT",
+    "lastSuccessAt": "2027-01-01T19:45:06.746Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:11.968Z",
     "backfillDepth": 20
@@ -1674,7 +1674,7 @@
   "semantic-kernel": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:36.266Z",
+    "lastPolledAt": "2027-01-01T19:45:06.834Z",
     "etag": "W/\"4df1608a22bdca833c89b0560eabd3c9\"",
     "lastModified": "Tue, 22 Dec 2026 23:46:07 GMT",
     "lastSuccessAt": "2026-12-23T13:35:29.977Z",
@@ -1685,10 +1685,10 @@
   "tinder": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:37:02.430Z",
+    "lastPolledAt": "2027-01-01T19:45:33.728Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:37:02.430Z",
+    "lastSuccessAt": "2027-01-01T19:45:33.728Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:12.373Z",
     "backfillDepth": 10
@@ -1696,10 +1696,10 @@
   "openai-engineering": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:36.329Z",
+    "lastPolledAt": "2027-01-01T19:45:06.901Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:36.329Z",
+    "lastSuccessAt": "2027-01-01T19:45:06.901Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:12.444Z",
     "backfillDepth": 500
@@ -1707,10 +1707,10 @@
   "pragmatic-engineer": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:36.524Z",
-    "etag": "W/\"bc650-P6tZFv0dpF9IBJCPYHmVEJMv+to\"",
+    "lastPolledAt": "2027-01-01T19:45:07.116Z",
+    "etag": "W/\"bc650-yOPekKlEls6rJjCYZzUPjIcd7nw\"",
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:36.524Z",
+    "lastSuccessAt": "2027-01-01T19:45:07.116Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:12.866Z",
     "backfillDepth": 20
@@ -1718,7 +1718,7 @@
   "arpit-bhayani": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:36.675Z",
+    "lastPolledAt": "2027-01-01T19:45:07.263Z",
     "etag": "W/\"2c93aa37ed1478aa7840ecaa43e98122\"",
     "lastModified": null,
     "lastSuccessAt": "2026-10-24T10:49:41.006Z",
@@ -1729,10 +1729,10 @@
   "netflix": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:37:05.044Z",
+    "lastPolledAt": "2027-01-01T19:45:36.458Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:37:05.044Z",
+    "lastSuccessAt": "2027-01-01T19:45:36.458Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T02:56:22.163Z",
     "backfillDepth": 10
@@ -1740,10 +1740,10 @@
   "datadog": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.058Z",
+    "lastPolledAt": "2027-01-01T19:44:42.521Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:12.058Z",
+    "lastSuccessAt": "2027-01-01T19:44:42.521Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T03:12:10.522Z",
     "backfillDepth": 94
@@ -1751,10 +1751,10 @@
   "ben-nadel": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.578Z",
+    "lastPolledAt": "2027-01-01T19:44:41.758Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:11.578Z",
+    "lastSuccessAt": "2027-01-01T19:44:41.758Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T12:51:24.306Z",
     "backfillDepth": 30
@@ -1762,10 +1762,10 @@
   "eli-bendersky": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.362Z",
+    "lastPolledAt": "2027-01-01T19:44:42.778Z",
     "etag": "\"13e6-663f7c54192f4-gzip\"",
     "lastModified": "Fri, 01 Jan 2027 01:07:57 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:12.362Z",
+    "lastSuccessAt": "2027-01-01T19:44:42.778Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T12:51:26.283Z",
     "backfillDepth": 5
@@ -1773,7 +1773,7 @@
   "erik-bernhardsson": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.558Z",
+    "lastPolledAt": "2027-01-01T19:44:43.097Z",
     "etag": "W/\"a92724b97769f2889fabfac9724d4e64-ssl\"",
     "lastModified": null,
     "lastSuccessAt": "2026-11-04T23:34:24.930Z",
@@ -1784,10 +1784,10 @@
   "etsy": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.712Z",
+    "lastPolledAt": "2027-01-01T19:44:43.162Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:12.712Z",
+    "lastSuccessAt": "2027-01-01T19:44:43.162Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T12:51:26.838Z",
     "backfillDepth": 20
@@ -1795,18 +1795,18 @@
   "flavio-copes": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.905Z",
+    "lastPolledAt": "2027-01-01T19:44:43.453Z",
     "lastError": null,
-    "etag": "W/\"c87d8044b021aa980266e6d7d53721fe\"",
+    "etag": "W/\"6ed99c009448314748cb000d98ea4127\"",
     "lastModified": null,
-    "lastSuccessAt": "2026-12-31T23:26:59.597Z",
+    "lastSuccessAt": "2027-01-01T19:44:43.453Z",
     "backfilledAt": "2026-06-12T07:55:25.460Z",
     "backfillDepth": 136
   },
   "heroku": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:14.586Z",
+    "lastPolledAt": "2027-01-01T19:44:45.450Z",
     "etag": "W/\"60a32fa1780d43838f94ebc9311fed2d\"",
     "lastModified": "Mon, 21 Dec 2026 17:39:22 GMT",
     "lastSuccessAt": "2026-12-22T00:24:08.896Z",
@@ -1817,10 +1817,10 @@
   "khalil-stemmler": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:16.471Z",
-    "etag": "W/\"8afcb94980c121d22f1308febe3c80e1-ssl\"",
+    "lastPolledAt": "2027-01-01T19:44:47.758Z",
+    "etag": "W/\"06dd09457b2f28fdbd1927d17c606266-ssl\"",
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:16.471Z",
+    "lastSuccessAt": "2027-01-01T19:44:47.758Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T12:51:39.201Z",
     "backfillDepth": 138
@@ -1828,10 +1828,10 @@
   "tailscale": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:28.770Z",
+    "lastPolledAt": "2027-01-01T19:45:00.951Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:28.770Z",
+    "lastSuccessAt": "2027-01-01T19:45:00.951Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T12:51:51.650Z",
     "backfillDepth": 15
@@ -1839,7 +1839,7 @@
   "upmostly": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:34.055Z",
+    "lastPolledAt": "2027-01-01T19:45:04.563Z",
     "etag": "\"f3796d94b3cec86fecb0da15610a56be-gzip\"",
     "lastModified": "Fri, 13 Oct 2023 12:09:15 GMT",
     "lastSuccessAt": "2026-06-11T12:51:55.725Z",
@@ -1850,10 +1850,10 @@
   "yelp": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:34.469Z",
+    "lastPolledAt": "2027-01-01T19:45:05.071Z",
     "etag": "W/\"6aff2605-3b66\"",
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:34.469Z",
+    "lastSuccessAt": "2027-01-01T19:45:05.071Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T12:52:00.884Z",
     "backfillDepth": 10
@@ -1861,10 +1861,10 @@
   "cred": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:11.978Z",
+    "lastPolledAt": "2027-01-01T19:44:42.439Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:11.978Z",
+    "lastSuccessAt": "2027-01-01T19:44:42.439Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T14:01:02.665Z",
     "backfillDepth": 10
@@ -1872,7 +1872,7 @@
   "allthingsdistributed": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.782Z",
+    "lastPolledAt": "2027-01-01T19:44:41.256Z",
     "etag": "\"c29c3cde4f42eeeccf96c5c597d4acc5\"",
     "lastModified": "Thu, 17 Dec 2026 13:22:38 GMT",
     "lastSuccessAt": "2026-12-17T21:58:30.283Z",
@@ -1883,7 +1883,7 @@
   "atlassian": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:10.785Z",
+    "lastPolledAt": "2027-01-01T19:44:41.260Z",
     "etag": "W/\"60e2dca8ee3d3b23ed5fb05e4da4b7dd\"",
     "lastModified": "Fri, 25 Dec 2026 00:33:08 GMT",
     "lastSuccessAt": "2026-12-25T05:46:42.486Z",
@@ -1894,7 +1894,7 @@
   "engineering-at-microsoft": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.387Z",
+    "lastPolledAt": "2027-01-01T19:44:42.807Z",
     "etag": "W/\"0fd707850c431dce51a3ca3bc3937db8\"",
     "lastModified": "Tue, 22 Dec 2026 22:31:05 GMT",
     "lastSuccessAt": "2026-12-22T22:56:48.239Z",
@@ -1905,10 +1905,10 @@
   "flipkart": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:12.955Z",
+    "lastPolledAt": "2027-01-01T19:44:43.491Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:12.955Z",
+    "lastSuccessAt": "2027-01-01T19:44:43.491Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T16:52:36.731Z",
     "backfillDepth": 10
@@ -1916,21 +1916,21 @@
   "google-cloud": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:13.217Z",
+    "lastPolledAt": "2027-01-01T19:44:43.733Z",
     "lastError": null,
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:13.217Z",
+    "lastSuccessAt": "2027-01-01T19:44:43.733Z",
     "backfilledAt": "2026-06-11T16:56:12.812Z",
     "backfillDepth": 20
   },
   "booking": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:19.056Z",
+    "lastPolledAt": "2027-01-01T19:44:49.672Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:19.056Z",
+    "lastSuccessAt": "2027-01-01T19:44:49.672Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T16:52:42.344Z",
     "backfillDepth": 10
@@ -1960,7 +1960,7 @@
   "thoughtworks": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:29.656Z",
+    "lastPolledAt": "2027-01-01T19:45:01.124Z",
     "etag": null,
     "lastModified": "Thu, 31 Dec 2026 12:52:41 GMT",
     "lastSuccessAt": "2026-12-31T14:19:57.241Z",
@@ -1971,7 +1971,7 @@
   "zerodha": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:34.951Z",
+    "lastPolledAt": "2027-01-01T19:45:06.065Z",
     "etag": "W/\"6b305ac7-266b2\"",
     "lastModified": "Sun, 27 Dec 2026 00:24:39 GMT",
     "lastSuccessAt": "2026-12-27T05:30:43.720Z",
@@ -1982,10 +1982,10 @@
   "swiggy": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:57.115Z",
+    "lastPolledAt": "2027-01-01T19:45:28.000Z",
     "etag": null,
     "lastModified": null,
-    "lastSuccessAt": "2027-01-01T06:36:57.115Z",
+    "lastSuccessAt": "2027-01-01T19:45:28.000Z",
     "lastError": null,
     "backfilledAt": "2026-06-11T16:53:23.428Z",
     "backfillDepth": 10
@@ -1993,7 +1993,7 @@
   "geoffrey-huntley": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:36.795Z",
+    "lastPolledAt": "2027-01-01T19:45:07.374Z",
     "etag": "W/\"3ab3d-sNcWMPKeHqDkrALLuZcprKX2zmg\"",
     "lastModified": null,
     "lastSuccessAt": "2026-12-31T14:20:03.959Z",
@@ -2004,10 +2004,10 @@
   "marko-denic": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:37.330Z",
-    "etag": "\"4678c84d4c1c63f1a083fa70c39febf3-br\"",
-    "lastModified": "Thu, 31 Dec 2026 09:00:00 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:37.330Z",
+    "lastPolledAt": "2027-01-01T19:45:07.983Z",
+    "etag": "\"40c9157ae51b47f438c76699a32a5c05-br\"",
+    "lastModified": "Fri, 01 Jan 2027 09:00:00 GMT",
+    "lastSuccessAt": "2027-01-01T19:45:07.983Z",
     "lastError": null,
     "backfilledAt": "2026-12-28T17:47:18.014Z",
     "backfillDepth": 110
@@ -2015,10 +2015,10 @@
   "anriku-patterns": {
     "status": "active",
     "failCount": 0,
-    "lastPolledAt": "2027-01-01T06:36:36.854Z",
-    "etag": "W/\"29a83-1a2cc93a7c0\"",
-    "lastModified": "Thu, 31 Dec 2026 14:49:18 GMT",
-    "lastSuccessAt": "2027-01-01T06:36:36.854Z",
+    "lastPolledAt": "2027-01-01T19:45:07.460Z",
+    "etag": "W/\"29a83-1a2d050fc6b\"",
+    "lastModified": "Fri, 01 Jan 2027 08:14:58 GMT",
+    "lastSuccessAt": "2027-01-01T19:45:07.460Z",
     "lastError": null,
     "backfilledAt": "2026-12-28T17:49:44.927Z",
     "backfillDepth": 82
